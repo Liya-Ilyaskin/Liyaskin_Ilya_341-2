@@ -1,0 +1,31 @@
+h3 { color: #2c3e50; }
+
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.tabs a {
+  text-decoration: none;
+  padding: 8px 16px;
+  background: #f8f9fa;
+  border-radius: 4px;
+  color: #333;
+  transition: background 0.3s, color 0.3s;
+}
+
+.tabs a:hover {
+  background: #e9ecef;
+}
+
+.tabs a.active {
+  background: #007bff;
+  color: white;
+}
+
+.tab-content {
+  padding: 15px;
+  border: 1px solid #dee2e6;
+  border-radius: 4px;
+}

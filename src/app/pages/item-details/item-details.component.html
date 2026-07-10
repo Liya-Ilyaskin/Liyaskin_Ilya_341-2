@@ -1,0 +1,11 @@
+<h3>Товар #{{ itemId }}</h3>
+
+<div class="tabs">
+  <a routerLink="details" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">📋 Детали</a>
+  <!-- ✅ Добавляем параметры запроса -->
+  <a routerLink="list" [queryParams]="{ list: 1, enable: true }" routerLinkActive="active">📚 Список</a>
+</div>
+
+<div class="tab-content">
+  <router-outlet></router-outlet>
+</div>
