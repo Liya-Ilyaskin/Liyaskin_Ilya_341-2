@@ -1,0 +1,27 @@
+<div class="book-container">
+  <h2>📚 Информация о книге</h2>
+  
+  <div class="book-card" *ngIf="book; else noBook">
+    <div class="book-header">
+      <span class="book-id">#{{ book.id }}</span>
+      <span class="book-post-id">Post #{{ book.postId }}</span>
+    </div>
+    
+    <h3 class="book-name">{{ book.name }}</h3>
+    
+    <div class="book-email">
+      <strong>📧 Email:</strong> {{ book.email }}
+    </div>
+    
+    <div class="book-body">
+      <strong>📝 Описание:</strong>
+      <p>{{ book.body }}</p>
+    </div>
+  </div>
+  
+  <ng-template #noBook>
+    <div class="no-book">
+      <p>❌ Книга не найдена</p>
+    </div>
+  </ng-template>
+</div>
