@@ -1,0 +1,12 @@
+/* Дополнительные стили поверх Bootstrap */
+.container {
+  max-width: 1200px;
+}
+
+.navbar-brand {
+  font-weight: bold;
+}
+
+.nav-link.active {
+  font-weight: bold;
+}
