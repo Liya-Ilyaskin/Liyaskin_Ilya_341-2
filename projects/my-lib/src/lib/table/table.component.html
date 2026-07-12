@@ -1,0 +1,31 @@
+<div class="table-container">
+  <h2>📋 Пользователи</h2>
+  <p class="table-info">Всего пользователей: {{ users.length }}</p>
+  
+  <table class="user-table">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Имя</th>
+        <th>Email</th>
+        <th>Роль</th>
+        <th>Статус</th>
+        <th>Дата регистрации</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let user of users">
+        <td>{{ user.id }}</td>
+        <td><strong>{{ user.name }}</strong></td>
+        <td>{{ user.email }}</td>
+        <td><span class="role-badge">{{ user.role }}</span></td>
+        <td>
+          <span class="status-badge" [class.active]="user.status === 'Активен'" [class.inactive]="user.status === 'Неактивен'">
+            {{ user.status }}
+          </span>
+        </td>
+        <td>{{ user.registered | date:'dd.MM.yyyy' }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
